@@ -1,0 +1,18 @@
+{
+  "payments": [
+    {
+      "payment_id": "PAY-3817",
+      "vendor": "MotionFrame Media",
+      "amount": 1500.00,
+      "status": "succeeded",
+      "description": "Initial Deposit"
+    },
+    {
+      "payment_id": "PAY-3921",
+      "vendor": "MotionFrame Media",
+      "amount": 1000.00,
+      "status": "scheduled",
+      "description": "Second Installment"
+    }
+  ]
+}

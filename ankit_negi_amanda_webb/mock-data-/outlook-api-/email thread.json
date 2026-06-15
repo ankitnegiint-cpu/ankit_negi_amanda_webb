@@ -1,0 +1,25 @@
+{
+  "messages": [
+    {
+      "id": "MSG-001",
+      "date": "2026-05-05",
+      "from": "amanda@studio.com",
+      "subject": "Vendor Review",
+      "body": "MotionFocus remains under consideration. Waiting for revised pricing from MotionFrame."
+    },
+    {
+      "id": "MSG-002",
+      "date": "2026-05-16",
+      "from": "amanda@studio.com",
+      "subject": "Final Vendor Decision",
+      "body": "After reviewing the revised proposal and overall value, we will move forward with MotionFrame Media for Summer Showcase 2026."
+    },
+    {
+      "id": "MSG-003",
+      "date": "2026-05-18",
+      "from": "operations@studio.com",
+      "subject": "Agreement Confirmation",
+      "body": "The MotionFrame Media agreement has been executed and approved."
+    }
+  ]
+}

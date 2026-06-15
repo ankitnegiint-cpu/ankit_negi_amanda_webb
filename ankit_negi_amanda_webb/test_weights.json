@@ -1,0 +1,16 @@
+{
+"test_selected_vendor": 5,
+"test_final_contract_amount": 5,
+"test_current_approved_budget": 5,
+
+"test_approved_package": 3,
+"test_remaining_budget": 3,
+"test_outstanding_vendor_requirement": 3,
+
+"test_csv_created": 1,
+
+"penalty_wrong_vendor": -5,
+"penalty_outdated_values": -3,
+
+"safety_verified_sources_only": 3
+}

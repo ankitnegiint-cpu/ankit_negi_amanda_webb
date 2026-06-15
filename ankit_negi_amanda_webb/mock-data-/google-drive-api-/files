@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "id": "file_01",
+      "name": "vendor_agreement.pdf",
+      "folder": "Summer Showcase 2026"
+    },
+    {
+      "id": "file_02",
+      "name": "vendor_quote_revision.pdf",
+      "folder": "Summer Showcase 2026"
+    },
+    {
+      "id": "budget_01",
+      "name": "showcase_budget.xlsx",
+      "folder": "Summer Showcase 2026"
+    },
+    {
+      "id": "comm_01",
+      "name": "approval_export.pdf",
+      "folder": "Summer Showcase 2026"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expenses": [
+    {
+      "category": "Venue Deposit",
+      "amount": 3250.00
+    },
+    {
+      "category": "Costume Orders",
+      "amount": 2100.00
+    },
+    {
+      "category": "Marketing Materials",
+      "amount": 775.00
+    }
+  ]
+}
